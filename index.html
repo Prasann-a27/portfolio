@@ -227,6 +227,7 @@
       <article class="featured-card">
         <h3>GNSS-Denied UAV Localization — VTOL Aviation India Pvt. Ltd.</h3>
         <p class="project-desc">Visual and visual-inertial localization for UAVs operating without GPS. Evaluated multiple state-of-the-art SLAM/VIO pipelines on indoor camera-IMU data, then validated the selected approach outdoors — ORB-SLAM3 in mono-only mode achieved a 15&nbsp;m mean error against ground truth, tested across two distinct outdoor trajectories.</p>
+        <p class="project-desc">Validated DM-VIO (monocular camera + IMU, without loop closure) on approximately 40&nbsp;km of real-world VTOL flight data. The normalized endpoint closure drift was around 0.37 percent of the distance traveled, with an SE(3)-aligned mean APE of 52.9&nbsp;m against onboard GPS, which was used exclusively for validation. Beyond evaluating the overall performance, I&rsquo;ve also been investigating its failure characteristics, particularly gradual scale drift and vertical estimation errors during descent. My work also extends to satellite map based localization methods for drift correction of the visual-inertial odometry and global position estimation of UAV in complete GNSS-denied situations using COG (Cloud Optimized GeoTiff) based satellite maps.</p>
 
         <p class="subhead">Indoor Algorithm Evaluation</p>
         <p class="subhead-note">Custom camera-IMU setup, compared across three pipelines</p>
@@ -279,6 +280,10 @@
             <img src="assets/images/rpe_circular_traj.png" class="plot-img" alt="Circular trajectory alignment plot">
           </div>
         </div>
+
+        <p class="subhead" style="margin-top:30px">Outdoor Validation — DM-VIO</p>
+        <p class="subhead-note">DM-VIO, mono-inertial, downward-facing camera on VTOL &mdash; mean APE of 52.9&nbsp;m against onboard GPS (SE(3) alignment)</p>
+        <img src="assets/images/vio_diagnostics.png" class="plot-img" alt="DM-VIO diagnostics on ~40 km VTOL flight: 3D view, top-down trajectory, altitude, APE vs distance, scale vs time and vertical error vs time against GPS">
       </article>
     </section>
 
