@@ -405,8 +405,9 @@
   </main>
 
   <footer>
-    © 2025 Prasanna Gebise — Hosted on GitHub Pages
+    © <span id="year"></span> Prasanna Gebise — Hosted on GitHub Pages
   </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 
 </body>
 </html>
